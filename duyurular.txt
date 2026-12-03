@@ -1,0 +1,4 @@
+5 Aralık: Python ile Otomasyon ve Betik Yazımı Atölyesi, Lab 3
+12 Aralık: Siber Güvenlik ve Ağ Temelleri Söyleşisi, Konferans Salonu
+19 Aralık: Açık Kaynak Proje Geliştirme Maratonu (Hackathon)
+26 Aralık: Kış Dönemi Kapanış ve Tanışma Kahvaltısı
