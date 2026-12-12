@@ -1,0 +1,9 @@
+Dec 03 21:35:03 ala systemd[1]: Stopping nginx.service - A high performance web server and a reverse proxy server...
+Dec 03 21:35:03 ala systemd[1]: nginx.service: Deactivated successfully.
+Dec 03 21:35:03 ala systemd[1]: Stopped nginx.service - A high performance web server and a reverse proxy server.
+-- Boot b2e041a9e7714ef6a92ce8507409461a --
+Dec 13 01:00:06 ala systemd[1]: Starting nginx.service - A high performance web server and a reverse proxy server...
+Dec 13 01:00:06 ala systemd[1]: Started nginx.service - A high performance web server and a reverse proxy server.
+::1 - - [13/Dec/2026:01:08:43 +0300] "HEAD / HTTP/1.1" 200 0 "-" "curl/8.18.0"
+::1 - - [13/Dec/2026:01:09:39 +0300] "GET / HTTP/1.1" 200 383 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
+::1 - - [13/Dec/2026:01:09:39 +0300] "GET /favicon.ico HTTP/1.1" 404 197 "http://localhost:8370/" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36 Edg/158.0.0.0"
